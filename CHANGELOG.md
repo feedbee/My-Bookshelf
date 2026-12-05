@@ -6,6 +6,13 @@ version as its baseline.
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-05
+
+### Changed
+
+- Update Mongoose to 9.13.2, express-handlebars to 9.0.6, and the transitive
+  glob dependency to 14.0.7.
+
 ## [1.0.0] - 2026-11-12
 
 ### Added
